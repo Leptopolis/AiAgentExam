@@ -1,2 +1,4 @@
 3Task/.venv/
 3Task/.env
+.env
+.venv/
